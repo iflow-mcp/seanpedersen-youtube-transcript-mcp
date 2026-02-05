@@ -29,3 +29,8 @@ def transcribe(youtube_video_url: str) -> str:
 
 if __name__ == "__main__":
     mcp.run()
+
+
+def main():
+    """Main entry point for the MCP server."""
+    mcp.run()

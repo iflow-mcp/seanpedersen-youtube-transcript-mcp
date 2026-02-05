@@ -1,0 +1,6 @@
+Metadata-Version: 2.4
+Name: iflow-mcp_seanpedersen-youtube-transcript-mcp-server
+Version: 0.1.0
+Requires-Python: >=3.11
+Requires-Dist: fastmcp>=2.10.1
+Requires-Dist: youtube-transcript-api>=1.2.1
